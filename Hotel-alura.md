@@ -1,1 +1,1 @@
-Welcome to the HotelAlura wiki!
+# paso 2
